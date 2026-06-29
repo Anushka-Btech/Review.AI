@@ -79,6 +79,3 @@ lib/
 | `OPENAI_API_KEY` | ✅ Yes | OpenAI API key for GPT-4o |
 | `GITHUB_TOKEN` | ⬜ Optional | GitHub token for private repo PRs |
 
-## License
-
-MIT
